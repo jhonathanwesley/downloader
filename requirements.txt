@@ -1,0 +1,4 @@
+ipykernel
+ipython
+requests
+beautifulsoup4
