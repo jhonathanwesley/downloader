@@ -6,8 +6,9 @@ import os
 def timestamp_gen():
     today = datetime.today()
     ymd_n_hour = f"{today}".split(' ')
-    ymd, hour = ymd_n_hour[0], ymd_n_hour[1].split('.')[0].replace(':', '-')
-    timestamp = f"{ymd}_"
+    hr_ms = ymd_n_hour[1].split('.')
+    ymd, hour, ms = ymd_n_hour[0], hr_ms[0].replace(':', '-'), hr_ms[1]
+    timestamp = f"{ymd}_{hour}_{ms}"
     return timestamp
 
 timestamp = timestamp_gen()
